@@ -6,14 +6,14 @@
 <title>Sapna Sleep — AI-Driven Sleep Optimization for Night Workers</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 90 90' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='90' height='90' rx='18' fill='%230d1026'/%3E%3Cpath d='M55 10C35 10 20 25 20 45C20 65 35 80 55 80C60 80 65 79 70 77C58 75 48 65 48 52C48 38 58 28 72 28C68 17 62 10 55 10Z' fill='%234a7fd4' opacity='.9'/%3E%3Ccircle cx='70' cy='20' r='5' fill='%23c8d9f5' opacity='.8'/%3E%3Cpath d='M75 12L76.5 15.5L80 17L76.5 18.5L75 22L73.5 18.5L70 17L73.5 15.5Z' fill='%23f0c060'/%3E%3C/svg%3E">
 <meta name="description" content="Sapna Sleep uses AI to actively improve sleep quality for night-shift workers, gig drivers, and busy people — not just track it. Join the beta waitlist.">
-<meta name="keywords" content="sleep optimization, AI sleep, night shift workers, sleep tracker, sleep health, wearable sleep">
+<meta name="keywords" content="sleep optimization, AI sleep, night shift workers, shift work sleep disorder, sleep tracker, sleep health, wearable sleep">
 <meta property="og:title" content="Sapna Sleep — AI-Driven Sleep Optimization">
 <meta property="og:description" content="Helping night workers & busy people sleep better and live brighter. Real-time AI interventions, not just tracking.">
 <meta property="og:url" content="https://sapnasleep.com">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Sapna Sleep — AI-Driven Sleep Optimization">
-<meta name="twitter:description" content="Helping night workers & busy people sleep better and live brighter."
+<meta name="twitter:description" content="Helping night workers & busy people sleep better and live brighter.">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.2/sql-wasm.js"></script>
 <style>
@@ -134,7 +134,7 @@ nav {
 .hero h1 span { color: var(--soft-blue); font-style: italic; }
 .tagline {
   font-size: clamp(1rem, 2.5vw, 1.25rem);
-  color: var(--muted); max-width: 500px;
+  color: var(--muted); max-width: 520px;
   margin: 18px auto 0; line-height: 1.6; font-weight: 300;
 }
 .founder-badge {
@@ -516,7 +516,7 @@ footer a { color: var(--soft-blue); text-decoration: none; }
       <path d="M75 12L76.5 15.5L80 17L76.5 18.5L75 22L73.5 18.5L70 17L73.5 15.5Z" fill="#f0c060"/>
     </svg>
     <h1>Sapna <span>Sleep</span></h1>
-    <p class="tagline">"Sapna" means dream in Hindi — helping night workers &amp; busy people sleep better and live brighter.</p>
+    <p class="tagline">"Sapna" means dream in Hindi — AI-driven sleep optimization built for night-shift workers, gig drivers, and anyone whose schedule fights their body clock.</p>
     <div class="founder-badge"><span class="dot"></span>Built by a Columbia University founder</div>
     <div class="hero-btns">
       <button class="btn-primary" onclick="showPage('tracker')">Track My Sleep</button>
@@ -530,24 +530,29 @@ footer a { color: var(--soft-blue); text-decoration: none; }
     <div class="wrap">
       <div class="reveal">
         <div class="section-label">The Problem</div>
-        <h2 class="section-title">Sleep deprivation is a global crisis</h2>
-        <p class="section-body">35% of adults worldwide struggle with poor sleep — yet existing solutions only track the problem. They don't fix it.</p>
+        <h2 class="section-title">Night shifts break your body's clock — nothing fixes it</h2>
+        <p class="section-body">Millions of people sleep against their biology every day for work. The result isn't just feeling tired — it's measurably worse sleep, higher health risk, and sleep tools that were never built for their schedule.</p>
       </div>
       <div class="problem-grid">
         <div class="p-card reveal">
-          <div class="num">35%</div>
-          <h3>Adults Affected</h3>
-          <p>More than 1 in 3 adults worldwide suffer from poor sleep quality.</p>
+          <div class="num">15M+</div>
+          <h3>US Night-Shift Workers</h3>
+          <p>Nurses, warehouse staff, security, and drivers — all sleeping on a schedule most sleep tech ignores entirely.</p>
+        </div>
+        <div class="p-card reveal">
+          <div class="num">62%</div>
+          <h3>Report Short Sleep</h3>
+          <p>Night-shift workers report short sleep duration at nearly double the rate of day-shift workers, per CDC research.</p>
+        </div>
+        <div class="p-card reveal">
+          <div class="num">32%</div>
+          <h3>Shift Work Disorder</h3>
+          <p>Roughly a third of night workers meet clinical criteria for shift work disorder — a diagnosable, disabling condition.</p>
         </div>
         <div class="p-card reveal">
           <div class="num">$411B</div>
           <h3>Economic Cost</h3>
           <p>Poor sleep costs the US economy alone $411B annually in lost productivity.</p>
-        </div>
-        <div class="p-card reveal">
-          <div class="num">0</div>
-          <h3>Real Interventions</h3>
-          <p>Oura, WHOOP, Apple Watch track — but don't provide real-time optimization.</p>
         </div>
       </div>
     </div>
@@ -558,29 +563,29 @@ footer a { color: var(--soft-blue); text-decoration: none; }
     <div class="wrap">
       <div class="reveal">
         <div class="section-label">Our Solution</div>
-        <h2 class="section-title">AI-driven real-time sleep optimization</h2>
-        <p class="section-body">Sapna Sleep doesn't just measure your sleep — it actively improves it using personalized AI interventions tailored to your biometrics.</p>
+        <h2 class="section-title">Built around your actual schedule</h2>
+        <p class="section-body">Sapna Sleep doesn't just measure your sleep — it actively helps you fall asleep on your clock and stay sharp through your shift, using real-time AI tuned to irregular schedules, not a standard 9-to-5 sleep model.</p>
       </div>
       <div class="how-grid">
         <div class="how-step reveal">
           <div class="how-icon">⌚</div>
           <h3>Wearable Data</h3>
-          <p>HRV, SpO2, movement from Oura, WHOOP, or Apple Watch</p>
+          <p>HRV, SpO2, movement from Oura, WHOOP, or Apple Watch — read on your schedule, whatever hours you keep</p>
         </div>
         <div class="how-step reveal">
           <div class="how-icon">🧠</div>
           <h3>AI Analysis</h3>
-          <p>Real-time pattern recognition and personalized sleep profiling</p>
+          <p>Personalized profiling built for rotating, overnight, and split shifts — not a generic circadian model</p>
         </div>
         <div class="how-step reveal">
           <div class="how-icon">💡</div>
           <h3>Live Interventions</h3>
-          <p>Light exposure, haptic feedback, sound — tailored to your physiology</p>
+          <p>Light, haptic, and sound cues timed to help you wind down after a night shift and stay alert during it</p>
         </div>
         <div class="how-step reveal">
           <div class="how-icon">🌙</div>
           <h3>Better Sleep</h3>
-          <p>Measurable improvements to sleep quality, recovery &amp; daytime energy</p>
+          <p>Daytime sleep that actually restores you, and real alertness when your shift needs it most</p>
         </div>
       </div>
     </div>
@@ -591,7 +596,8 @@ footer a { color: var(--soft-blue); text-decoration: none; }
     <div class="wrap">
       <div class="reveal">
         <div class="section-label">Market Opportunity</div>
-        <h2 class="section-title">A $100B+ market ready to disrupt</h2>
+        <h2 class="section-title">A $100B+ market, with a wide-open niche</h2>
+        <p class="section-body">Night-shift and nonstandard-schedule workers are a large, specifically underserved segment of this market — millions of people in the US alone — that no major sleep-tech product targets directly.</p>
       </div>
       <div class="market-row">
         <div class="market-stat reveal">
@@ -608,11 +614,12 @@ footer a { color: var(--soft-blue); text-decoration: none; }
         <table class="comp-table">
           <thead><tr><th>Company</th><th>Strength</th><th>Weakness</th></tr></thead>
           <tbody>
-            <tr class="sapna-row"><td>✦ Sapna Sleep</td><td>Real-time AI interventions</td><td class="comp-highlight">The gap we fill</td></tr>
-            <tr><td>Oura</td><td>Sleep tracking, HRV</td><td>No active optimization</td></tr>
-            <tr><td>WHOOP</td><td>Recovery biometrics</td><td>Expensive subscription</td></tr>
-            <tr><td>Apple Watch</td><td>Large user base</td><td>Battery limits tracking</td></tr>
-            <tr><td>Garmin</td><td>Advanced sleep data</td><td>Battery life</td></tr>
+            <tr class="sapna-row"><td>✦ Sapna Sleep</td><td>Real-time interventions built for irregular schedules</td><td class="comp-highlight">The gap we fill</td></tr>
+            <tr><td>Oura</td><td>Sleep tracking, HRV, AI coaching (Oura Advisor), blood pressure signals</td><td>Built for general wellness, not shift-work schedules</td></tr>
+            <tr><td>WHOOP</td><td>Recovery biometrics, proactive AI check-ins</td><td>Subscription-based, built for athletes &amp; general performance</td></tr>
+            <tr><td>Apple Watch</td><td>Large install base, Sleep Score (2025)</td><td>Generalist tool, no shift-work tuning</td></tr>
+            <tr><td>Garmin</td><td>Sleep coach, HRV status</td><td>Outdoor/fitness focus, not shift-work tuned</td></tr>
+            <tr><td>Eight Sleep</td><td>Real-time temperature intervention, AI Autopilot</td><td>$2,000+ hardware + required subscription, not schedule-aware</td></tr>
           </tbody>
         </table>
       </div>
@@ -630,7 +637,7 @@ footer a { color: var(--soft-blue); text-decoration: none; }
         <div class="rm-item reveal">
           <h3>Phase 1 — Now</h3>
           <ul>
-            <li>Waitlist sign-up &amp; onboard first 25–50 beta testers</li>
+            <li>Waitlist sign-up &amp; onboard first 50 beta testers — nurses, warehouse &amp; logistics workers, rideshare drivers, security staff</li>
             <li>Continue customer interviews with shift workers &amp; students</li>
             <li>Student competition circuit — TigerLaunch &amp; accelerator applications</li>
           </ul>
@@ -639,8 +646,8 @@ footer a { color: var(--soft-blue); text-decoration: none; }
           <h3>Phase 2 — Closed Beta</h3>
           <ul>
             <li>Launch closed beta to early testers</li>
-            <li>Implement feedback loop &amp; refine AI suggestions</li>
-            <li>Prepare wearable integration (Rook API or alternative)</li>
+            <li>Implement feedback loop &amp; refine AI suggestions using the Claude API for pattern analysis</li>
+            <li>Direct wearable integrations (Apple HealthKit, Oura) first, Rook API layered in for broader device coverage</li>
           </ul>
         </div>
         <div class="rm-item reveal">
@@ -661,16 +668,16 @@ footer a { color: var(--soft-blue); text-decoration: none; }
       <div class="reveal">
         <div class="section-label">Funding Ask</div>
         <h2 class="section-title">Seeking $250K Pre-Seed</h2>
-        <p class="section-body" style="margin:0 auto">Strategic capital to build, validate, and launch the first AI sleep intervention platform.</p>
+        <p class="section-body" style="margin:0 auto">Strategic capital to build, validate, and launch the first AI sleep intervention platform built for irregular schedules.</p>
       </div>
       <div class="fund-ring reveal">
         <div class="donut-wrap">
           <svg width="200" height="200" viewBox="0 0 200 200">
             <circle cx="100" cy="100" r="70" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="28"/>
-            <circle cx="100" cy="100" r="70" fill="none" stroke="#4a7fd4" stroke-width="28" stroke-dasharray="175.9 263.9" stroke-dashoffset="0"/>
-            <circle cx="100" cy="100" r="70" fill="none" stroke="#8b5cf6" stroke-width="28" stroke-dasharray="131.9 307.9" stroke-dashoffset="-175.9"/>
-            <circle cx="100" cy="100" r="70" fill="none" stroke="#f0c060" stroke-width="28" stroke-dasharray="87.9 351.9" stroke-dashoffset="-307.8"/>
-            <circle cx="100" cy="100" r="70" fill="none" stroke="#c8d9f5" stroke-width="28" stroke-dasharray="44.0 395.8" stroke-dashoffset="-395.7"/>
+            <circle cx="100" cy="100" r="70" fill="none" stroke="#4a7fd4" stroke-width="28" stroke-dasharray="109.9 329.9" stroke-dashoffset="0"/>
+            <circle cx="100" cy="100" r="70" fill="none" stroke="#8b5cf6" stroke-width="28" stroke-dasharray="153.9 285.9" stroke-dashoffset="-109.9"/>
+            <circle cx="100" cy="100" r="70" fill="none" stroke="#f0c060" stroke-width="28" stroke-dasharray="109.9 329.9" stroke-dashoffset="-263.8"/>
+            <circle cx="100" cy="100" r="70" fill="none" stroke="#c8d9f5" stroke-width="28" stroke-dasharray="66.0 373.8" stroke-dashoffset="-373.7"/>
           </svg>
           <div class="donut-center">
             <span class="ask">$250K</span>
@@ -679,17 +686,17 @@ footer a { color: var(--soft-blue); text-decoration: none; }
         </div>
       </div>
       <div class="fund-legend reveal">
-        <div class="fund-item"><div class="fund-dot" style="background:#4a7fd4"></div>40% AI Model</div>
-        <div class="fund-item"><div class="fund-dot" style="background:#8b5cf6"></div>30% App Dev</div>
-        <div class="fund-item"><div class="fund-dot" style="background:#f0c060"></div>20% Marketing</div>
-        <div class="fund-item"><div class="fund-dot" style="background:#c8d9f5"></div>10% Legal</div>
+        <div class="fund-item"><div class="fund-dot" style="background:#4a7fd4"></div>25% AI &amp; Product (built on Claude API)</div>
+        <div class="fund-item"><div class="fund-dot" style="background:#8b5cf6"></div>35% App Dev &amp; Wearable Integration</div>
+        <div class="fund-item"><div class="fund-dot" style="background:#f0c060"></div>25% Marketing</div>
+        <div class="fund-item"><div class="fund-dot" style="background:#c8d9f5"></div>15% Legal</div>
       </div>
     </div>
   </section>
 
   <!-- CTA -->
   <div class="cta-section reveal">
-    <h2>Ready to sleep smarter?</h2>
+    <h2>Ready to sleep smarter — on your schedule?</h2>
     <p>Join the waitlist or reach out to learn about early access and investment opportunities.</p>
     <button class="btn-primary" onclick="showPage('waitlist')">Get Early Access</button>
     <a class="cta-email" href="mailto:hello@sapnasleep.com">hello@sapnasleep.com</a>
@@ -709,6 +716,7 @@ footer a { color: var(--soft-blue); text-decoration: none; }
     <div class="tracker-header">
       <h1>🌙 Sleep Tracker</h1>
       <p>Log your sleep, spot patterns, and get personalized insights — all stored locally on your device.</p>
+      <div id="log-reminder" style="margin-top:12px;font-size:.9rem;"></div>
     </div>
 
     <!-- INSIGHT CARDS -->
@@ -729,6 +737,16 @@ footer a { color: var(--soft-blue); text-decoration: none; }
         <div class="i-val" id="ins-total">0</div>
         <div class="i-lbl">Total Entries</div>
       </div>
+      <div class="insight-card">
+        <div class="i-val" id="ins-naps">0</div>
+        <div class="i-lbl">Naps (7d)</div>
+      </div>
+    </div>
+
+    <!-- SHIFT COMPARISON -->
+    <div class="log-card" id="shift-compare-card" style="display:none">
+      <h2>🔄 Sleep By Shift Type</h2>
+      <div class="insights-row" id="shift-compare-row"></div>
     </div>
 
     <!-- CHART -->
@@ -741,18 +759,28 @@ footer a { color: var(--soft-blue); text-decoration: none; }
 
     <!-- LOG FORM -->
     <div class="log-card">
-      <h2>✦ Log Tonight's Sleep</h2>
+      <h2 style="display:flex;align-items:center;justify-content:space-between;padding-right:20px;flex-wrap:wrap;gap:8px;">
+        <span>✦ Log Your Sleep</span>
+        <button class="btn-secondary" onclick="copyYesterday()" style="font-size:.8rem;padding:8px 16px;">↻ Same as yesterday</button>
+      </h2>
       <div class="form-grid">
+        <div class="form-group full">
+          <label>What are you logging?</label>
+          <div class="pill-group" id="entrytype-group">
+            <div class="pill selected" onclick="togglePill(this,'entrytype')">🌙 Main Sleep</div>
+            <div class="pill" onclick="togglePill(this,'entrytype')">💤 Nap</div>
+          </div>
+        </div>
         <div class="form-group">
           <label>Date</label>
           <input type="date" id="f-date">
         </div>
         <div class="form-group">
-          <label>Bedtime</label>
+          <label>Sleep Start</label>
           <input type="time" id="f-bedtime">
         </div>
         <div class="form-group">
-          <label>Wake Time</label>
+          <label>Sleep End</label>
           <input type="time" id="f-wake">
         </div>
         <div class="form-group">
@@ -781,6 +809,16 @@ footer a { color: var(--soft-blue); text-decoration: none; }
           </div>
         </div>
         <div class="form-group full">
+          <label>Shift Type</label>
+          <div class="pill-group" id="shift-group">
+            <div class="pill" onclick="togglePill(this,'shift')">☀️ Day Shift</div>
+            <div class="pill" onclick="togglePill(this,'shift')">🌙 Night Shift</div>
+            <div class="pill" onclick="togglePill(this,'shift')">🔄 Rotating</div>
+            <div class="pill" onclick="togglePill(this,'shift')">💤 Day Off</div>
+          </div>
+          <div style="font-size:.75rem;color:var(--muted);margin-top:6px;">We use this to show you how your sleep differs across shift types.</div>
+        </div>
+        <div class="form-group full">
           <label>Contributing Factors</label>
           <div class="pill-group" id="factors-group">
             <div class="pill" onclick="togglePill(this,'factor')">☕ Caffeine</div>
@@ -789,7 +827,6 @@ footer a { color: var(--soft-blue); text-decoration: none; }
             <div class="pill" onclick="togglePill(this,'factor')">🏃 Exercise</div>
             <div class="pill" onclick="togglePill(this,'factor')">😰 Stress</div>
             <div class="pill" onclick="togglePill(this,'factor')">🌡️ Too Hot</div>
-            <div class="pill" onclick="togglePill(this,'factor')">🌙 Night Shift</div>
             <div class="pill" onclick="togglePill(this,'factor')">💊 Medication</div>
           </div>
         </div>
@@ -827,7 +864,7 @@ footer a { color: var(--soft-blue); text-decoration: none; }
       <path d="M75 12L76.5 15.5L80 17L76.5 18.5L75 22L73.5 18.5L70 17L73.5 15.5Z" fill="#f0c060"/>
     </svg>
     <h1>Join the Waitlist</h1>
-    <p>Be among the first 50 beta testers for Sapna Sleep. We're building the future of sleep optimization for night workers and busy people everywhere.</p>
+    <p>Be among the first 50 beta testers for Sapna Sleep — the first sleep tool built for people whose schedule fights their body clock: night-shift workers, gig drivers, and beyond.</p>
 
     <div class="wl-form">
       <div class="form-group">
@@ -894,7 +931,21 @@ function showPage(name) {
   window.scrollTo(0, 0);
   if (name === 'tracker') renderTracker();
   if (name === 'waitlist') renderWaitlist();
+  // Remember where they were, so coming back to sapnasleep.com picks up
+  // right where they left off (e.g. straight back into the Sleep Tracker).
+  try { localStorage.setItem('sapna_last_page', name); } catch(e) {}
 }
+
+// On load, jump straight back to the tracker (or wherever) if that's
+// where the person was last, instead of always starting at Home.
+(function restoreLastPage() {
+  try {
+    const last = localStorage.getItem('sapna_last_page');
+    if (last && last !== 'home' && document.getElementById('page-' + last)) {
+      showPage(last);
+    }
+  } catch(e) {}
+})();
 
 // ════════════════════════════════
 //  DATABASE (sql.js → localStorage fallback)
@@ -924,8 +975,13 @@ async function initDB() {
       mood TEXT,
       factors TEXT,
       notes TEXT,
+      shift_type TEXT,
+      entry_type TEXT DEFAULT 'main',
       created_at TEXT DEFAULT CURRENT_TIMESTAMP
     )`);
+    // Migration: add columns to any pre-existing local database from before these fields existed
+    try { db.run(`ALTER TABLE sleep_logs ADD COLUMN shift_type TEXT`); } catch(e) { /* column already exists */ }
+    try { db.run(`ALTER TABLE sleep_logs ADD COLUMN entry_type TEXT DEFAULT 'main'`); } catch(e) { /* column already exists */ }
     db.run(`CREATE TABLE IF NOT EXISTS waitlist (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       name TEXT NOT NULL,
@@ -971,8 +1027,8 @@ function setStar(v) {
 }
 
 function togglePill(el, group) {
-  if (group === 'mood') {
-    document.querySelectorAll('#mood-group .pill').forEach(p => p.classList.remove('selected'));
+  if (group === 'mood' || group === 'shift' || group === 'entrytype') {
+    el.parentElement.querySelectorAll('.pill').forEach(p => p.classList.remove('selected'));
     el.classList.add('selected');
   } else {
     el.classList.toggle('selected');
@@ -1009,7 +1065,26 @@ function clearForm() {
   document.querySelectorAll('.star-btn').forEach(b => b.classList.remove('active'));
   document.getElementById('qual-label').textContent = 'Tap to rate';
   document.querySelectorAll('.pill').forEach(p => p.classList.remove('selected'));
+  // Default back to "Main Sleep" so the toggle is never left blank
+  document.querySelector('#entrytype-group .pill')?.classList.add('selected');
   document.getElementById('form-msg').textContent = '';
+}
+
+// Pull the most recent entry (excluding naps) and pre-fill shift + times,
+// so a shift worker on a repeating pattern can log in one tap.
+function copyYesterday() {
+  const mainLogs = getLogs().filter(l => (l.entry_type || 'main') !== 'nap');
+  if (!mainLogs.length) { showToast('No previous entry to copy yet.'); return; }
+  const prev = mainLogs[0];
+  if (prev.bedtime) document.getElementById('f-bedtime').value = prev.bedtime;
+  if (prev.wake_time) document.getElementById('f-wake').value = prev.wake_time;
+  autoDuration();
+  if (prev.shift_type) {
+    document.querySelectorAll('#shift-group .pill').forEach(p => {
+      p.classList.toggle('selected', p.textContent.trim() === prev.shift_type);
+    });
+  }
+  showToast('↻ Copied yesterday\'s shift & times — adjust as needed.');
 }
 
 function saveSleep() {
@@ -1019,31 +1094,34 @@ function saveSleep() {
   const dur = parseFloat(document.getElementById('f-dur').value);
   const notes = document.getElementById('f-notes').value.trim();
   const mood = document.querySelector('#mood-group .pill.selected')?.textContent?.trim() || '';
+  const shiftType = document.querySelector('#shift-group .pill.selected')?.textContent?.trim() || '';
   const factors = [...document.querySelectorAll('#factors-group .pill.selected')].map(p => p.textContent.trim()).join(', ');
+  const entryTypeRaw = document.querySelector('#entrytype-group .pill.selected')?.textContent?.trim() || '';
+  const entryType = entryTypeRaw.includes('Nap') ? 'nap' : 'main';
 
   if (!date) { showMsg('form-msg', 'Please select a date.', true); return; }
   if (!dur || isNaN(dur)) { showMsg('form-msg', 'Please enter or calculate duration.', true); return; }
 
-  const entry = { date, bedtime, wake_time: wake, duration: dur, quality: selectedQuality || null, mood, factors, notes };
+  const entry = { date, bedtime, wake_time: wake, duration: dur, quality: selectedQuality || null, mood, factors, notes, shift_type: shiftType, entry_type: entryType };
 
   if (db) {
     try {
-      db.run(`INSERT INTO sleep_logs (date, bedtime, wake_time, duration, quality, mood, factors, notes)
-              VALUES (?,?,?,?,?,?,?,?)`,
-        [entry.date, entry.bedtime, entry.wake_time, entry.duration, entry.quality, entry.mood, entry.factors, entry.notes]);
+      db.run(`INSERT INTO sleep_logs (date, bedtime, wake_time, duration, quality, mood, factors, notes, shift_type, entry_type)
+              VALUES (?,?,?,?,?,?,?,?,?,?)`,
+        [entry.date, entry.bedtime, entry.wake_time, entry.duration, entry.quality, entry.mood, entry.factors, entry.notes, entry.shift_type, entry.entry_type]);
       saveDB();
     } catch(e) {
-      // maybe duplicate — try to overwrite
+      // maybe duplicate — try to overwrite (same date, same entry type)
       try {
-        db.run(`UPDATE sleep_logs SET bedtime=?, wake_time=?, duration=?, quality=?, mood=?, factors=?, notes=? WHERE date=?`,
-          [entry.bedtime, entry.wake_time, entry.duration, entry.quality, entry.mood, entry.factors, entry.notes, entry.date]);
+        db.run(`UPDATE sleep_logs SET bedtime=?, wake_time=?, duration=?, quality=?, mood=?, factors=?, notes=?, shift_type=? WHERE date=? AND entry_type=?`,
+          [entry.bedtime, entry.wake_time, entry.duration, entry.quality, entry.mood, entry.factors, entry.notes, entry.shift_type, entry.date, entry.entry_type]);
         saveDB();
       } catch(e2) { console.warn(e2); }
     }
   } else {
     // localStorage fallback
     const logs = lsGet('sapna_sleep_logs');
-    const idx = logs.findIndex(l => l.date === date);
+    const idx = logs.findIndex(l => l.date === date && (l.entry_type || 'main') === entry.entry_type);
     if (idx >= 0) logs[idx] = {...logs[idx], ...entry};
     else logs.push({...entry, id: Date.now()});
     lsSet('sapna_sleep_logs', logs);
@@ -1079,22 +1157,23 @@ function getLogs() {
 
 function renderTracker() {
   const logs = getLogs();
-  // Insights
-  const recent = logs.filter(l => {
-    const d = new Date(l.date);
-    const cutoff = new Date(); cutoff.setDate(cutoff.getDate() - 7);
-    return d >= cutoff;
-  });
+  const mainLogs = logs.filter(l => (l.entry_type || 'main') !== 'nap');
+  const napLogs = logs.filter(l => l.entry_type === 'nap');
+
+  // Insights (main sleep only, so naps don't skew the numbers)
+  const cutoff7 = new Date(); cutoff7.setDate(cutoff7.getDate() - 7);
+  const recent = mainLogs.filter(l => new Date(l.date) >= cutoff7);
   const avgDur = recent.length ? (recent.reduce((s,l) => s + (l.duration||0), 0) / recent.length).toFixed(1) : '—';
   const qualLogs = recent.filter(l => l.quality);
   const avgQual = qualLogs.length ? (qualLogs.reduce((s,l) => s + l.quality, 0) / qualLogs.length).toFixed(1) : '—';
   document.getElementById('ins-avg').textContent = avgDur !== '—' ? avgDur + 'h' : '—';
   document.getElementById('ins-quality').textContent = avgQual !== '—' ? avgQual + '★' : '—';
   document.getElementById('ins-total').textContent = logs.length;
-  // streak
+  document.getElementById('ins-naps').textContent = napLogs.filter(l => new Date(l.date) >= cutoff7).length;
+  // streak (based on main sleep entries)
   let streak = 0;
   const today = new Date(); today.setHours(0,0,0,0);
-  const sortedDates = [...new Set(logs.map(l=>l.date))].sort((a,b)=>b.localeCompare(a));
+  const sortedDates = [...new Set(mainLogs.map(l=>l.date))].sort((a,b)=>b.localeCompare(a));
   for (let i = 0; i < sortedDates.length; i++) {
     const d = new Date(sortedDates[i]); d.setHours(0,0,0,0);
     const expected = new Date(today); expected.setDate(expected.getDate() - i);
@@ -1102,11 +1181,44 @@ function renderTracker() {
   }
   document.getElementById('ins-streak').textContent = streak;
 
+  // Friendly reminder — makes it obvious at a glance whether today is logged
+  const reminderEl = document.getElementById('log-reminder');
+  const todayStr = today.toISOString().split('T')[0];
+  if (!mainLogs.length) {
+    reminderEl.textContent = '';
+  } else if (mainLogs[0].date === todayStr) {
+    reminderEl.innerHTML = `<span style="color:var(--green)">✓ Today's sleep is logged — ${streak} day streak!</span>`;
+  } else {
+    reminderEl.innerHTML = `<span style="color:var(--gold)">You haven't logged your last sleep yet — add it below.</span>`;
+  }
+
+  // Shift comparison — only once there's enough spread to be meaningful
+  const byShift = {};
+  mainLogs.forEach(l => {
+    if (!l.shift_type) return;
+    (byShift[l.shift_type] ||= []).push(l);
+  });
+  const shiftTypes = Object.keys(byShift);
+  const compareCard = document.getElementById('shift-compare-card');
+  if (shiftTypes.length >= 2) {
+    compareCard.style.display = '';
+    document.getElementById('shift-compare-row').innerHTML = shiftTypes.map(st => {
+      const arr = byShift[st];
+      const avg = (arr.reduce((s,l) => s + (l.duration||0), 0) / arr.length).toFixed(1);
+      return `<div class="insight-card">
+        <div class="i-val">${avg}h</div>
+        <div class="i-lbl">${st} (${arr.length} log${arr.length === 1 ? '' : 's'})</div>
+      </div>`;
+    }).join('');
+  } else {
+    compareCard.style.display = 'none';
+  }
+
   // Chart
   const chartCard = document.getElementById('chart-card');
-  if (logs.length > 1) {
+  if (mainLogs.length > 1) {
     chartCard.style.display = '';
-    const last14 = [...logs].sort((a,b) => a.date.localeCompare(b.date)).slice(-14);
+    const last14 = [...mainLogs].sort((a,b) => a.date.localeCompare(b.date)).slice(-14);
     const maxDur = Math.max(...last14.map(l => l.duration || 0), 8);
     const barsEl = document.getElementById('chart-bars');
     barsEl.innerHTML = last14.map(l => {
@@ -1130,13 +1242,15 @@ function renderTracker() {
   }
   histEl.innerHTML = `<table class="history-table">
     <thead><tr>
-      <th>Date</th><th>Duration</th><th>Quality</th><th>Mood</th><th>Factors</th><th></th>
+      <th>Date</th><th>Type</th><th>Duration</th><th>Quality</th><th>Shift</th><th>Mood</th><th>Factors</th><th></th>
     </tr></thead>
     <tbody>
       ${logs.map(l => `<tr>
         <td>${l.date}</td>
+        <td>${l.entry_type === 'nap' ? '💤 Nap' : '🌙 Main'}</td>
         <td>${l.duration ? l.duration + 'h' : '—'}</td>
         <td>${l.quality ? '★'.repeat(l.quality) : '—'}</td>
+        <td>${l.shift_type || '—'}</td>
         <td>${l.mood || '—'}</td>
         <td style="max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${l.factors || '—'}</td>
         <td><button class="del-btn" onclick="deleteSleep(${l.id})">✕</button></td>
@@ -1251,13 +1365,15 @@ document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 function exportCSV() {
   const logs = getLogs();
   if (!logs.length) { showToast('No entries to export yet.'); return; }
-  const headers = ['Date','Bedtime','Wake Time','Duration (hrs)','Quality (1-5)','Mood','Factors','Notes'];
+  const headers = ['Date','Entry Type','Sleep Start','Sleep End','Duration (hrs)','Quality (1-5)','Shift Type','Mood','Factors','Notes'];
   const rows = logs.map(l => [
     l.date || '',
+    l.entry_type === 'nap' ? 'Nap' : 'Main',
     l.bedtime || '',
     l.wake_time || '',
     l.duration || '',
     l.quality || '',
+    l.shift_type || '',
     l.mood || '',
     l.factors || '',
     (l.notes || '').replace(/"/g, '""')
