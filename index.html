@@ -5,15 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sapna Sleep — AI-Driven Sleep Optimization for Night Workers</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 90 90' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='90' height='90' rx='18' fill='%230d1026'/%3E%3Cpath d='M55 10C35 10 20 25 20 45C20 65 35 80 55 80C60 80 65 79 70 77C58 75 48 65 48 52C48 38 58 28 72 28C68 17 62 10 55 10Z' fill='%234a7fd4' opacity='.9'/%3E%3Ccircle cx='70' cy='20' r='5' fill='%23c8d9f5' opacity='.8'/%3E%3Cpath d='M75 12L76.5 15.5L80 17L76.5 18.5L75 22L73.5 18.5L70 17L73.5 15.5Z' fill='%23f0c060'/%3E%3C/svg%3E">
-<meta name="description" content="Sapna Sleep uses AI to actively improve sleep quality for night-shift workers, gig drivers, and busy people — not just track it. Join the beta waitlist.">
+<meta name="description" content="Sapna Sleep is a sleep tracker and AI coach built for night-shift workers, gig drivers, and irregular schedules. Join the free beta.">
 <meta name="keywords" content="sleep optimization, AI sleep, night shift workers, shift work sleep disorder, sleep tracker, sleep health, wearable sleep">
 <meta property="og:title" content="Sapna Sleep — AI-Driven Sleep Optimization">
-<meta property="og:description" content="Helping night workers & busy people sleep better and live brighter. Real-time AI interventions, not just tracking.">
+<meta property="og:description" content="Sleep tracking and AI coaching built around your actual shift schedule. Free beta open now.">
 <meta property="og:url" content="https://sapnasleep.com">
 <meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://sapnasleep.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sapnasleep.com/og-image.png">
 <meta name="twitter:title" content="Sapna Sleep — AI-Driven Sleep Optimization">
-<meta name="twitter:description" content="Helping night workers & busy people sleep better and live brighter.">
+<meta name="twitter:description" content="Sleep tracking and AI coaching built around your actual shift schedule. Free beta open now.">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.2/sql-wasm.js"></script>
 <style>
@@ -230,6 +234,11 @@ section { padding: 80px 0; }
 }
 .how-step h3 { font-size: .9375rem; font-weight: 600; color: var(--moon); margin-bottom: 8px; }
 .how-step p { font-size: .85rem; color: var(--muted); line-height: 1.55; }
+
+.soon { display:inline-block; font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; color:var(--gold); border:1px solid rgba(240,192,96,.35); border-radius:100px; padding:2px 10px; margin-bottom:8px; }
+.story-quote { font-size:1.0625rem; line-height:1.8; color:var(--muted); max-width:680px; }
+.story-sig { margin-top:18px; color:var(--moon); font-weight:600; font-size:.95rem; }
+.fine { font-size:.75rem; color:var(--muted); line-height:1.6; }
 
 /* ── MARKET ── */
 .market-row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
@@ -453,7 +462,7 @@ footer {
   position: relative; z-index: 1;
   border-top: 1px solid rgba(74,127,212,.1);
   padding: 32px 40px;
-  display: flex; align-items: center; justify-content: space-between;
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
   font-size: .8rem; color: var(--muted);
 }
 footer a { color: var(--soft-blue); text-decoration: none; }
@@ -517,7 +526,7 @@ footer a { color: var(--soft-blue); text-decoration: none; }
     </svg>
     <h1>Sapna <span>Sleep</span></h1>
     <p class="tagline">"Sapna" means dream in Hindi — AI-driven sleep optimization built for night-shift workers, gig drivers, and anyone whose schedule fights their body clock.</p>
-    <div class="founder-badge"><span class="dot"></span>Built by a Columbia University founder</div>
+    <div class="founder-badge"><span class="dot"></span>Founded in 2025 by a South Florida delivery driver</div>
     <div class="hero-btns">
       <button class="btn-primary" onclick="showPage('tracker')">Track My Sleep</button>
       <button class="btn-secondary" onclick="showPage('waitlist')">Join the Waitlist</button>
@@ -558,32 +567,48 @@ footer a { color: var(--soft-blue); text-decoration: none; }
     </div>
   </section>
 
+  <!-- OUR STORY -->
+  <section>
+    <div class="wrap">
+      <div class="reveal">
+        <div class="section-label">Our Story</div>
+        <h2 class="section-title">Built by someone on an irregular schedule</h2>
+        <p class="story-quote">Sapna was founded in 2025 while I was driving Uber Eats in South Florida. Based in Boca Raton, I drove from Jupiter to West Palm Beach to Miami. Working at night and on an irregular schedule showed me firsthand that most sleep apps assume you sleep at night. So I started building one that doesn't.</p>
+        <p class="story-sig">Anuraag Hooda, Founder</p>
+      </div>
+    </div>
+  </section>
+
   <!-- THE SOLUTION -->
   <section style="background: rgba(26,31,60,.4);">
     <div class="wrap">
       <div class="reveal">
-        <div class="section-label">Our Solution</div>
+        <div class="section-label">How It Will Work</div>
         <h2 class="section-title">Built around your actual schedule</h2>
-        <p class="section-body">Sapna Sleep doesn't just measure your sleep — it actively helps you fall asleep on your clock and stay sharp through your shift, using real-time AI tuned to irregular schedules, not a standard 9-to-5 sleep model.</p>
+        <p class="section-body">Sapna Sleep is being built to do more than measure your sleep: to help you fall asleep on your clock and stay sharp through your shift, with AI tuned to irregular schedules, not a standard 9-to-5 sleep model. <strong style="color:var(--moon)">Today's beta includes the sleep tracker. The rest rolls out in later beta phases.</strong></p>
       </div>
       <div class="how-grid">
         <div class="how-step reveal">
           <div class="how-icon">⌚</div>
+          <span class="soon">Coming in beta</span>
           <h3>Wearable Data</h3>
           <p>HRV, SpO2, movement from Oura, WHOOP, or Apple Watch — read on your schedule, whatever hours you keep</p>
         </div>
         <div class="how-step reveal">
           <div class="how-icon">🧠</div>
+          <span class="soon">Coming in beta</span>
           <h3>AI Analysis</h3>
           <p>Personalized profiling built for rotating, overnight, and split shifts — not a generic circadian model</p>
         </div>
         <div class="how-step reveal">
           <div class="how-icon">💡</div>
+          <span class="soon">On the roadmap</span>
           <h3>Live Interventions</h3>
           <p>Light, haptic, and sound cues timed to help you wind down after a night shift and stay alert during it</p>
         </div>
         <div class="how-step reveal">
           <div class="how-icon">🌙</div>
+          <span class="soon" style="color:var(--green);border-color:rgba(52,211,153,.35)">Live now: tracker</span>
           <h3>Better Sleep</h3>
           <p>Daytime sleep that actually restores you, and real alertness when your shift needs it most</p>
         </div>
@@ -596,17 +621,17 @@ footer a { color: var(--soft-blue); text-decoration: none; }
     <div class="wrap">
       <div class="reveal">
         <div class="section-label">Market Opportunity</div>
-        <h2 class="section-title">A $100B+ market, with a wide-open niche</h2>
-        <p class="section-body">Night-shift and nonstandard-schedule workers are a large, specifically underserved segment of this market — millions of people in the US alone — that no major sleep-tech product targets directly.</p>
+        <h2 class="section-title">A fast-growing market with a wide-open niche</h2>
+        <p class="section-body">Night-shift and nonstandard-schedule workers are a large, specifically underserved segment of this market — millions of people in the US alone — that few sleep-tech products target directly.</p>
       </div>
       <div class="market-row">
         <div class="market-stat reveal">
           <div class="big">$40B+</div>
-          <div class="label">Sleep Tech Market by 2030<br><span style="opacity:.6">10× expected growth</span></div>
+          <div class="label">Sleep Tech Market by 2030</div>
         </div>
         <div class="market-stat reveal">
           <div class="big">$61B+</div>
-          <div class="label">Wearable Health Market by 2027<br><span style="opacity:.6">Accelerating demand</span></div>
+          <div class="label">Wearable Health Market by 2027</div>
         </div>
       </div>
       <div class="reveal" style="margin-top:48px">
@@ -705,7 +730,8 @@ footer a { color: var(--soft-blue); text-decoration: none; }
 
   <footer>
     <span>© 2026 Sapna Sleep</span>
-    <span><a href="mailto:hello@sapnasleep.com">hello@sapnasleep.com</a></span>
+    <span><a href="https://www.linkedin.com/company/sapnasleep" target="_blank" rel="noopener">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:hello@sapnasleep.com">hello@sapnasleep.com</a></span>
+    <span class="fine" style="flex-basis:100%;text-align:center">Sapna Sleep is a wellness tool, not a medical device. It does not diagnose or treat any condition. Talk to a doctor about persistent sleep problems.</span>
   </footer>
 </div>
 
@@ -717,6 +743,7 @@ footer a { color: var(--soft-blue); text-decoration: none; }
     <div class="tracker-header">
       <h1>🌙 Sleep Tracker</h1>
       <p>Log your sleep, spot patterns, and get personalized insights — all stored locally on your device.</p>
+      <p class="fine" style="margin-top:8px">Your data stays on this device. Clearing your browser data deletes it, so use Export CSV to keep a backup. Wellness tool only, not medical advice.</p>
       <div id="log-reminder" style="margin-top:12px;font-size:.9rem;"></div>
     </div>
 
@@ -881,10 +908,12 @@ footer a { color: var(--soft-blue); text-decoration: none; }
         <select id="wl-type">
           <option value="">Select your profile</option>
           <option>Night shift worker</option>
-          <option>Gig economy driver</option>
+          <option>Rideshare / delivery driver</option>
+          <option>Warehouse / logistics worker</option>
+          <option>Security staff</option>
           <option>Student</option>
           <option>Remote worker</option>
-          <option>Healthcare professional</option>
+          <option>Nurse / healthcare professional</option>
           <option>Investor / Advisor</option>
           <option>Other</option>
         </select>
@@ -893,6 +922,7 @@ footer a { color: var(--soft-blue); text-decoration: none; }
         <label>How did you hear about us?</label>
         <input type="text" id="wl-source" placeholder="Social media, friend, Columbia, etc.">
       </div>
+      <div class="fine" style="margin-bottom:12px">We'll only use your email for beta updates. No spam, and we never sell your information.</div>
       <div class="submit-row">
         <span class="form-msg" id="wl-msg"></span>
         <button class="btn-primary" style="width:100%" onclick="saveWaitlist()">Reserve My Spot →</button>
@@ -910,6 +940,7 @@ footer a { color: var(--soft-blue); text-decoration: none; }
       <div class="section-label" style="margin-bottom:8px">Reach the Team</div>
       <p style="color:var(--muted); font-size:.9rem; line-height:1.7;">Have questions about Sapna Sleep, the product, or investment opportunities? We'd love to hear from you.</p>
       <a href="mailto:hello@sapnasleep.com" style="color:var(--soft-blue); font-weight:600; display:block; margin-top:12px;">hello@sapnasleep.com →</a>
+      <a href="https://www.linkedin.com/company/sapnasleep" target="_blank" rel="noopener" style="color:var(--soft-blue); font-weight:600; display:block; margin-top:8px;">Follow us on LinkedIn →</a>
     </div>
   </div>
 </div>
@@ -1393,6 +1424,19 @@ function exportCSV() {
 // ════════════════════════════════
 //  INIT
 // ════════════════════════════════
+// Remember where a visitor came from (e.g. sapnasleep.com/?ref=instagram)
+// and pre-fill the waitlist "How did you hear about us?" field.
+(function trackSource() {
+  try {
+    const p = new URLSearchParams(location.search);
+    const ref = p.get('ref') || p.get('utm_source') || p.get('src');
+    if (ref) localStorage.setItem('sapna_ref', ref.slice(0, 60));
+    const saved = localStorage.getItem('sapna_ref');
+    const el = document.getElementById('wl-source');
+    if (saved && el && !el.value) el.value = saved;
+  } catch(e) {}
+})();
+
 initDB();
 </script>
 </body>
